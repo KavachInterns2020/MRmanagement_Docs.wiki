@@ -2,7 +2,7 @@ Welcome to the MRmanagement_Docs wiki!
 
 # Online sites on MR management
 
-While searching for the websites we came across this page which mad software distribution for pharmacies
+While searching for the websites we came across this page which made software distribution for pharmacies
 
 ** https://www.margcompusoft.com/distribution/pharma_software.html**
 
